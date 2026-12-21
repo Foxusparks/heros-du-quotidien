@@ -1,0 +1,11 @@
+{
+  "name": "heros-du-quotidien",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PWA de suivi d'habitudes gamifiée, en français.",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
